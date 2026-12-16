@@ -10,8 +10,8 @@ Como usar este documento:
   indexado no OpenAlex, e em **português (PT)**, para pegar teses, anais e
   revistas nacionais.
 - Termos entre aspas são buscados como **frase exata**.
-- A coluna "Validado?" é para a Alessandra marcar: ✅ manter, ❌ remover,
-  ✏️ ajustar.
+- A coluna "Validado?" é para a Alessandra marcar: (ok) manter, (x) remover,
+  (/) ajustar.
 
 ---
 
